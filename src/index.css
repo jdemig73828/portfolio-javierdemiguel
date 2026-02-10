@@ -1,0 +1,37 @@
+Portfolio Javier de Miguel
+
+Portfolio profesional desarrollado con React, Vite y Tailwind CSS. Enfocado en diseño estratégico, UX/UI y Behavioral Design.
+
+🛠️ Tecnologías
+
+React: Biblioteca UI.
+
+Vite: Entorno de desarrollo y empaquetador.
+
+Tailwind CSS: Framework de estilos utilitarios.
+
+Lucide React: Iconografía.
+
+🚀 Instalación y Ejecución
+
+Clonar el repositorio:
+
+git clone [https://github.com/TU-USUARIO/NOMBRE-DEL-REPO.git](https://github.com/TU-USUARIO/NOMBRE-DEL-REPO.git)
+cd NOMBRE-DEL-REPO
+
+
+Instalar dependencias:
+
+npm install
+
+
+Iniciar servidor de desarrollo:
+
+npm run dev
+
+
+📦 Construcción para Producción
+
+Para generar los archivos estáticos optimizados para producción:
+
+npm run build
